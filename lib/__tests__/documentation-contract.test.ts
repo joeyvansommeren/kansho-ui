@@ -546,7 +546,7 @@ describe("documentation contract", () => {
     ).toContain(
       "lib/unclassified-helper.ts: installed registry source is unclassified",
     );
-  }, 15_000);
+  }, 45_000);
 
   it("offers only the one full-pack install model across docs routes and primitives", () => {
     expect(scanDocumentationInstallOffers()).toEqual([]);

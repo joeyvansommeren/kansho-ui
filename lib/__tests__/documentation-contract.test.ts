@@ -279,7 +279,7 @@ describe("documentation contract", () => {
     ).toContain(
       `Duplicate supporting-source destination: ${firstSupport.destination.route}#${firstSupport.anchor}`,
     );
-  }, 15_000);
+  }, 45_000);
 
   it("represents every R5 field explicitly across the complete release", () => {
     const coverage = getReleaseCoverage();

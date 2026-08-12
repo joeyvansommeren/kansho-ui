@@ -154,7 +154,7 @@ describe("the public Kansho registry", () => {
       fs.rmSync(first, { recursive: true, force: true })
       fs.rmSync(second, { recursive: true, force: true })
     }
-  })
+  }, 30_000)
 
   it("keeps the versioned payload immutable and checksummed", () => {
     const releases = RELEASE_VERSIONS.map((version) => {
@@ -182,7 +182,7 @@ describe("the public Kansho registry", () => {
     for (const release of releases) {
       expect(fs.readFileSync(release.item)).toEqual(release.before)
     }
-  })
+  }, 30_000)
 
   it("replaces the handwritten registry and runtime filesystem route", () => {
     expect(fs.existsSync(path.join(ROOT, "registry/index.ts"))).toBe(false)

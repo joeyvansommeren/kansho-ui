@@ -1,0 +1,7 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/joeyvansommeren/kansho-ui/discussions
+    about: >
+      General questions, how-to, and ideas belong in Discussions —
+      not in Issues.

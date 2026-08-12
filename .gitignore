@@ -1,0 +1,13 @@
+node_modules
+.next
+.turbo
+out
+*.log
+.DS_Store
+.env*
+!.env.example
+tsconfig.tsbuildinfo
+.tr-*
+.vercel
+backups/
+.worktrees/

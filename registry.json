@@ -1,0 +1,1773 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "kansho",
+  "homepage": "https://components.getkansho.com",
+  "items": [
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "kansho",
+      "type": "registry:block",
+      "title": "Kansho UI",
+      "description": "The complete Kansho UI component pack for agentic products, including primitives, workflows, operations, and theme behavior.",
+      "author": "Joey van Sommeren <https://joeyvansommeren.com>",
+      "dependencies": [
+        "@dnd-kit/core@^6.3.1",
+        "@dnd-kit/sortable@^10.0.0",
+        "@dnd-kit/utilities@^3.2.2",
+        "@radix-ui/react-checkbox@^1.3.3",
+        "@radix-ui/react-context-menu@^2.2.16",
+        "@radix-ui/react-dialog@^1.1.15",
+        "@radix-ui/react-dropdown-menu@^2.1.16",
+        "@radix-ui/react-popover@^1.1.15",
+        "@radix-ui/react-select@^2.2.6",
+        "@radix-ui/react-slot@^1.2.4",
+        "@radix-ui/react-tabs@^1.1.13",
+        "@radix-ui/react-tooltip@^1.2.8",
+        "class-variance-authority@^0.7.1",
+        "clsx@^2.1.1",
+        "cmdk@^1.1.1",
+        "lucide-react@^1.16.0",
+        "next@16.2.6",
+        "react@19.2.4",
+        "react-day-picker@^10.0.1",
+        "tailwind-merge@^3.6.0",
+        "tw-animate-css@^1.4.0"
+      ],
+      "files": [
+        {
+          "path": "components/action-modals/action-modal.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/action-modal.tsx"
+        },
+        {
+          "path": "components/action-modals/cloud-empty-state-modal.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/cloud-empty-state-modal.tsx"
+        },
+        {
+          "path": "components/action-modals/document-glyph.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/document-glyph.tsx"
+        },
+        {
+          "path": "components/action-modals/file-icon.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/file-icon.tsx"
+        },
+        {
+          "path": "components/action-modals/knowledge-attach-modal.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/knowledge-attach-modal.tsx"
+        },
+        {
+          "path": "components/action-modals/tabs-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/tabs-bar.tsx"
+        },
+        {
+          "path": "components/action-modals/update-project-modal.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/update-project-modal.tsx"
+        },
+        {
+          "path": "components/action-modals/upload-documents-modal.tsx",
+          "type": "registry:component",
+          "target": "@components/action-modals/upload-documents-modal.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-capability-matrix.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-capability-matrix.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-card-detail.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-card-detail.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-communication-lane.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-communication-lane.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-health-row.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-health-row.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-linking-rule.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-linking-rule.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-registry-row.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-registry-row.tsx"
+        },
+        {
+          "path": "components/agent-setup/agent-team-builder.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/agent-team-builder.tsx"
+        },
+        {
+          "path": "components/agent-setup/handoff-approval-gate.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/handoff-approval-gate.tsx"
+        },
+        {
+          "path": "components/agent-setup/handoff-contract-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/handoff-contract-card.tsx"
+        },
+        {
+          "path": "components/agent-setup/multi-agent-run-group.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/multi-agent-run-group.tsx"
+        },
+        {
+          "path": "components/agent-setup/permission-boundary-inspector.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/permission-boundary-inspector.tsx"
+        },
+        {
+          "path": "components/agent-setup/role-instruction-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/role-instruction-editor.tsx"
+        },
+        {
+          "path": "components/agent-setup/setup-states.ts",
+          "type": "registry:component",
+          "target": "@components/agent-setup/setup-states.ts"
+        },
+        {
+          "path": "components/agent-setup/team-template-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/team-template-card.tsx"
+        },
+        {
+          "path": "components/agent-setup/tool-assignment-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/agent-setup/tool-assignment-panel.tsx"
+        },
+        {
+          "path": "components/agent/agent-plan-activity.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/agent-plan-activity.tsx"
+        },
+        {
+          "path": "components/agent/approval-actions.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/approval-actions.tsx"
+        },
+        {
+          "path": "components/agent/approval-card-base.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/approval-card-base.tsx"
+        },
+        {
+          "path": "components/agent/audit-log-row.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/audit-log-row.tsx"
+        },
+        {
+          "path": "components/agent/citation-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/citation-card.tsx"
+        },
+        {
+          "path": "components/agent/code-block.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/code-block.tsx"
+        },
+        {
+          "path": "components/agent/compose-box.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/compose-box.tsx"
+        },
+        {
+          "path": "components/agent/conversation-rich.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/conversation-rich.tsx"
+        },
+        {
+          "path": "components/agent/cost-chip.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/cost-chip.tsx"
+        },
+        {
+          "path": "components/agent/human-approval-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/human-approval-card.tsx"
+        },
+        {
+          "path": "components/agent/inline-artifact-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/inline-artifact-card.tsx"
+        },
+        {
+          "path": "components/agent/inline-url-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/inline-url-pill.tsx"
+        },
+        {
+          "path": "components/agent/long-running-task-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/long-running-task-card.tsx"
+        },
+        {
+          "path": "components/agent/markdown-block.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/markdown-block.tsx"
+        },
+        {
+          "path": "components/agent/memory-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/memory-viewer.tsx"
+        },
+        {
+          "path": "components/agent/message-action-toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/message-action-toolbar.tsx"
+        },
+        {
+          "path": "components/agent/message-bubble.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/message-bubble.tsx"
+        },
+        {
+          "path": "components/agent/message-group.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/message-group.tsx"
+        },
+        {
+          "path": "components/agent/permission-history-row.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/permission-history-row.tsx"
+        },
+        {
+          "path": "components/agent/permission-request.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/permission-request.tsx"
+        },
+        {
+          "path": "components/agent/plan-todo.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/plan-todo.tsx"
+        },
+        {
+          "path": "components/agent/progress-meter.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/progress-meter.tsx"
+        },
+        {
+          "path": "components/agent/provider-outage-notice.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/provider-outage-notice.tsx"
+        },
+        {
+          "path": "components/agent/question-options-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/question-options-card.tsx"
+        },
+        {
+          "path": "components/agent/reasoning-activity.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/reasoning-activity.tsx"
+        },
+        {
+          "path": "components/agent/retry-failure-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/retry-failure-card.tsx"
+        },
+        {
+          "path": "components/agent/run-control-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/run-control-bar.tsx"
+        },
+        {
+          "path": "components/agent/run-details-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/run-details-panel.tsx"
+        },
+        {
+          "path": "components/agent/skills-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/skills-picker.tsx"
+        },
+        {
+          "path": "components/agent/software-connect-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/software-connect-card.tsx"
+        },
+        {
+          "path": "components/agent/status-dot.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/status-dot.tsx"
+        },
+        {
+          "path": "components/agent/status-glyph.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/status-glyph.tsx"
+        },
+        {
+          "path": "components/agent/status-meta.ts",
+          "type": "registry:component",
+          "target": "@components/agent/status-meta.ts"
+        },
+        {
+          "path": "components/agent/status-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/status-pill.tsx"
+        },
+        {
+          "path": "components/agent/status-types.ts",
+          "type": "registry:component",
+          "target": "@components/agent/status-types.ts"
+        },
+        {
+          "path": "components/agent/step-status-row.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/step-status-row.tsx"
+        },
+        {
+          "path": "components/agent/streaming-indicator.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/streaming-indicator.tsx"
+        },
+        {
+          "path": "components/agent/thinking-indicator.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/thinking-indicator.tsx"
+        },
+        {
+          "path": "components/agent/thinking-process.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/thinking-process.tsx"
+        },
+        {
+          "path": "components/agent/tool-call-card.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/tool-call-card.tsx"
+        },
+        {
+          "path": "components/agent/tool-call-group.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/tool-call-group.tsx"
+        },
+        {
+          "path": "components/agent/trace-block.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/trace-block.tsx"
+        },
+        {
+          "path": "components/agent/url-favicon.tsx",
+          "type": "registry:component",
+          "target": "@components/agent/url-favicon.tsx"
+        },
+        {
+          "path": "components/board/assignee-stack.tsx",
+          "type": "registry:component",
+          "target": "@components/board/assignee-stack.tsx"
+        },
+        {
+          "path": "components/board/board-column-frame.tsx",
+          "type": "registry:component",
+          "target": "@components/board/board-column-frame.tsx"
+        },
+        {
+          "path": "components/board/board-priority.ts",
+          "type": "registry:component",
+          "target": "@components/board/board-priority.ts"
+        },
+        {
+          "path": "components/board/delete-column-dialog.tsx",
+          "type": "registry:component",
+          "target": "@components/board/delete-column-dialog.tsx"
+        },
+        {
+          "path": "components/board/kanban-board.tsx",
+          "type": "registry:component",
+          "target": "@components/board/kanban-board.tsx"
+        },
+        {
+          "path": "components/board/kanban-card.tsx",
+          "type": "registry:component",
+          "target": "@components/board/kanban-card.tsx"
+        },
+        {
+          "path": "components/board/kanban-column.tsx",
+          "type": "registry:component",
+          "target": "@components/board/kanban-column.tsx"
+        },
+        {
+          "path": "components/board/task-card.tsx",
+          "type": "registry:component",
+          "target": "@components/board/task-card.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-communication-graph.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-communication-graph.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-fleet-row.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-fleet-row.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-memory-drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-memory-drawer.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-message-handoff-card.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-message-handoff-card.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-process-inspector.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-process-inspector.tsx"
+        },
+        {
+          "path": "components/control-plane/agent-run-checklist.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/agent-run-checklist.tsx"
+        },
+        {
+          "path": "components/control-plane/cost-attribution-row.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/cost-attribution-row.tsx"
+        },
+        {
+          "path": "components/control-plane/mcp-server-list.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/mcp-server-list.tsx"
+        },
+        {
+          "path": "components/control-plane/mission-board-card.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/mission-board-card.tsx"
+        },
+        {
+          "path": "components/control-plane/mission-board-column.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/mission-board-column.tsx"
+        },
+        {
+          "path": "components/control-plane/orchestrator-delegation-card.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/orchestrator-delegation-card.tsx"
+        },
+        {
+          "path": "components/control-plane/permission-legend.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/permission-legend.tsx"
+        },
+        {
+          "path": "components/control-plane/permission-scope-map.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/permission-scope-map.tsx"
+        },
+        {
+          "path": "components/control-plane/policy-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/policy-editor.tsx"
+        },
+        {
+          "path": "components/control-plane/resource-access-ledger.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/resource-access-ledger.tsx"
+        },
+        {
+          "path": "components/control-plane/scope-escalation-request.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/scope-escalation-request.tsx"
+        },
+        {
+          "path": "components/control-plane/session-branch-switcher.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/session-branch-switcher.tsx"
+        },
+        {
+          "path": "components/control-plane/skills-management-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/skills-management-panel.tsx"
+        },
+        {
+          "path": "components/control-plane/stuck-needs-input-card.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/stuck-needs-input-card.tsx"
+        },
+        {
+          "path": "components/control-plane/token-budget-meter.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/token-budget-meter.tsx"
+        },
+        {
+          "path": "components/control-plane/verification-receipt.tsx",
+          "type": "registry:component",
+          "target": "@components/control-plane/verification-receipt.tsx"
+        },
+        {
+          "path": "components/inputs/combobox.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/combobox.tsx"
+        },
+        {
+          "path": "components/inputs/command-input.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/command-input.tsx"
+        },
+        {
+          "path": "components/inputs/copyable-field.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/copyable-field.tsx"
+        },
+        {
+          "path": "components/inputs/field.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/field.tsx"
+        },
+        {
+          "path": "components/inputs/inline-editable.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/inline-editable.tsx"
+        },
+        {
+          "path": "components/inputs/model-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/model-picker.tsx"
+        },
+        {
+          "path": "components/inputs/multi-select.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/multi-select.tsx"
+        },
+        {
+          "path": "components/inputs/number-stepper.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/number-stepper.tsx"
+        },
+        {
+          "path": "components/inputs/password-input.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/password-input.tsx"
+        },
+        {
+          "path": "components/inputs/search-input.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/search-input.tsx"
+        },
+        {
+          "path": "components/inputs/select.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/select.tsx"
+        },
+        {
+          "path": "components/inputs/token-input.tsx",
+          "type": "registry:component",
+          "target": "@components/inputs/token-input.tsx"
+        },
+        {
+          "path": "components/loaders/braille-loader.tsx",
+          "type": "registry:component",
+          "target": "@components/loaders/braille-loader.tsx"
+        },
+        {
+          "path": "components/loaders/braille-spinners.ts",
+          "type": "registry:component",
+          "target": "@components/loaders/braille-spinners.ts"
+        },
+        {
+          "path": "components/loaders/skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/loaders/skeleton.tsx"
+        },
+        {
+          "path": "components/loaders/spinner.tsx",
+          "type": "registry:component",
+          "target": "@components/loaders/spinner.tsx"
+        },
+        {
+          "path": "components/memory/memory-cleanup-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-cleanup-panel.tsx"
+        },
+        {
+          "path": "components/memory/memory-conflict-resolver.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-conflict-resolver.tsx"
+        },
+        {
+          "path": "components/memory/memory-diff-rollback.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-diff-rollback.tsx"
+        },
+        {
+          "path": "components/memory/memory-fact-card.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-fact-card.tsx"
+        },
+        {
+          "path": "components/memory/memory-graph.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-graph.tsx"
+        },
+        {
+          "path": "components/memory/memory-layer-overview.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-layer-overview.tsx"
+        },
+        {
+          "path": "components/memory/memory-promotion-queue.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-promotion-queue.tsx"
+        },
+        {
+          "path": "components/memory/memory-provenance-drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-provenance-drawer.tsx"
+        },
+        {
+          "path": "components/memory/memory-timeline.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-timeline.tsx"
+        },
+        {
+          "path": "components/memory/memory-types.ts",
+          "type": "registry:component",
+          "target": "@components/memory/memory-types.ts"
+        },
+        {
+          "path": "components/memory/memory-write-receipt.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/memory-write-receipt.tsx"
+        },
+        {
+          "path": "components/memory/retrieved-context-inspector.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/retrieved-context-inspector.tsx"
+        },
+        {
+          "path": "components/memory/shared-memory-matrix.tsx",
+          "type": "registry:component",
+          "target": "@components/memory/shared-memory-matrix.tsx"
+        },
+        {
+          "path": "components/monitor/activity-feed.tsx",
+          "type": "registry:component",
+          "target": "@components/monitor/activity-feed.tsx"
+        },
+        {
+          "path": "components/monitor/agent-identity-chip.tsx",
+          "type": "registry:component",
+          "target": "@components/monitor/agent-identity-chip.tsx"
+        },
+        {
+          "path": "components/monitor/agent-monitor-card.tsx",
+          "type": "registry:component",
+          "target": "@components/monitor/agent-monitor-card.tsx"
+        },
+        {
+          "path": "components/monitor/status-legend.tsx",
+          "type": "registry:component",
+          "target": "@components/monitor/status-legend.tsx"
+        },
+        {
+          "path": "components/sandbox/browser-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/browser-preview.tsx"
+        },
+        {
+          "path": "components/sandbox/code-editor-pane.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/code-editor-pane.tsx"
+        },
+        {
+          "path": "components/sandbox/code-relevance-annotation.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/code-relevance-annotation.tsx"
+        },
+        {
+          "path": "components/sandbox/diff-view.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/diff-view.tsx"
+        },
+        {
+          "path": "components/sandbox/file-tree.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/file-tree.tsx"
+        },
+        {
+          "path": "components/sandbox/generated-file-card.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/generated-file-card.tsx"
+        },
+        {
+          "path": "components/sandbox/run-summary-card.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/run-summary-card.tsx"
+        },
+        {
+          "path": "components/sandbox/tab-strip.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/tab-strip.tsx"
+        },
+        {
+          "path": "components/sandbox/terminal.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/terminal.tsx"
+        },
+        {
+          "path": "components/sandbox/test-result-card.tsx",
+          "type": "registry:component",
+          "target": "@components/sandbox/test-result-card.tsx"
+        },
+        {
+          "path": "components/shell/app-shell.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/app-shell.tsx"
+        },
+        {
+          "path": "components/shell/collapsed-side-nav.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/collapsed-side-nav.tsx"
+        },
+        {
+          "path": "components/shell/command-palette.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/command-palette.tsx"
+        },
+        {
+          "path": "components/shell/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/empty-state.tsx"
+        },
+        {
+          "path": "components/shell/page-header.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/page-header.tsx"
+        },
+        {
+          "path": "components/shell/panel-shell.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/panel-shell.tsx"
+        },
+        {
+          "path": "components/shell/setup-check-row.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/setup-check-row.tsx"
+        },
+        {
+          "path": "components/shell/side-nav.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/side-nav.tsx"
+        },
+        {
+          "path": "components/shell/status-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/status-bar.tsx"
+        },
+        {
+          "path": "components/shell/theme-toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/theme-toggle.tsx"
+        },
+        {
+          "path": "components/shell/top-nav.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/top-nav.tsx"
+        },
+        {
+          "path": "components/shell/window-toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/shell/window-toolbar.tsx"
+        },
+        {
+          "path": "components/surfaces/data-table.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/data-table.tsx"
+        },
+        {
+          "path": "components/surfaces/log-table.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/log-table.tsx"
+        },
+        {
+          "path": "components/surfaces/metric-card-tokens.ts",
+          "type": "registry:component",
+          "target": "@components/surfaces/metric-card-tokens.ts"
+        },
+        {
+          "path": "components/surfaces/metric-card.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/metric-card.tsx"
+        },
+        {
+          "path": "components/surfaces/mini-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/mini-chart.tsx"
+        },
+        {
+          "path": "components/surfaces/modal.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/modal.tsx"
+        },
+        {
+          "path": "components/surfaces/session-row.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/session-row.tsx"
+        },
+        {
+          "path": "components/surfaces/settings-row.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/settings-row.tsx"
+        },
+        {
+          "path": "components/surfaces/status-card.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/status-card.tsx"
+        },
+        {
+          "path": "components/surfaces/toast.tsx",
+          "type": "registry:component",
+          "target": "@components/surfaces/toast.tsx"
+        },
+        {
+          "path": "components/tasks/artifact-preview-row.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/artifact-preview-row.tsx"
+        },
+        {
+          "path": "components/tasks/artifact-stack.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/artifact-stack.tsx"
+        },
+        {
+          "path": "components/tasks/context-group-header.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/context-group-header.tsx"
+        },
+        {
+          "path": "components/tasks/continuation-token-banner.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/continuation-token-banner.tsx"
+        },
+        {
+          "path": "components/tasks/dependency-graph-mini.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/dependency-graph-mini.tsx"
+        },
+        {
+          "path": "components/tasks/linked-resource-tray.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/linked-resource-tray.tsx"
+        },
+        {
+          "path": "components/tasks/replay-fork-checkpoint-control.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/replay-fork-checkpoint-control.tsx"
+        },
+        {
+          "path": "components/tasks/task-activity-receipt.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/task-activity-receipt.tsx"
+        },
+        {
+          "path": "components/tasks/task-envelope-card.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/task-envelope-card.tsx"
+        },
+        {
+          "path": "components/tasks/task-lifecycle-row.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/task-lifecycle-row.tsx"
+        },
+        {
+          "path": "components/tasks/task-proof-checklist.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/task-proof-checklist.tsx"
+        },
+        {
+          "path": "components/tasks/task-reroute-control.tsx",
+          "type": "registry:component",
+          "target": "@components/tasks/task-reroute-control.tsx"
+        },
+        {
+          "path": "components/tasks/task-types.ts",
+          "type": "registry:component",
+          "target": "@components/tasks/task-types.ts"
+        },
+        {
+          "path": "components/ui/agent-dot.tsx",
+          "type": "registry:ui",
+          "target": "@ui/agent-dot.tsx"
+        },
+        {
+          "path": "components/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@ui/alert.tsx"
+        },
+        {
+          "path": "components/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@ui/badge.tsx"
+        },
+        {
+          "path": "components/ui/breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@ui/breadcrumb.tsx"
+        },
+        {
+          "path": "components/ui/button-group.tsx",
+          "type": "registry:ui",
+          "target": "@ui/button-group.tsx"
+        },
+        {
+          "path": "components/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@ui/button.tsx"
+        },
+        {
+          "path": "components/ui/card.tsx",
+          "type": "registry:ui",
+          "target": "@ui/card.tsx"
+        },
+        {
+          "path": "components/ui/checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@ui/checkbox.tsx"
+        },
+        {
+          "path": "components/ui/choice-card.tsx",
+          "type": "registry:ui",
+          "target": "@ui/choice-card.tsx"
+        },
+        {
+          "path": "components/ui/context-menu.tsx",
+          "type": "registry:ui",
+          "target": "@ui/context-menu.tsx"
+        },
+        {
+          "path": "components/ui/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@ui/date-picker.tsx"
+        },
+        {
+          "path": "components/ui/disclosure.tsx",
+          "type": "registry:ui",
+          "target": "@ui/disclosure.tsx"
+        },
+        {
+          "path": "components/ui/dropdown-menu.tsx",
+          "type": "registry:ui",
+          "target": "@ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "components/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@ui/field.tsx"
+        },
+        {
+          "path": "components/ui/icon-button.tsx",
+          "type": "registry:ui",
+          "target": "@ui/icon-button.tsx"
+        },
+        {
+          "path": "components/ui/inline-confirm-button.tsx",
+          "type": "registry:ui",
+          "target": "@ui/inline-confirm-button.tsx"
+        },
+        {
+          "path": "components/ui/input.tsx",
+          "type": "registry:ui",
+          "target": "@ui/input.tsx"
+        },
+        {
+          "path": "components/ui/interactive-container.tsx",
+          "type": "registry:ui",
+          "target": "@ui/interactive-container.tsx"
+        },
+        {
+          "path": "components/ui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@ui/kbd.tsx"
+        },
+        {
+          "path": "components/ui/legend.tsx",
+          "type": "registry:ui",
+          "target": "@ui/legend.tsx"
+        },
+        {
+          "path": "components/ui/pagination.tsx",
+          "type": "registry:ui",
+          "target": "@ui/pagination.tsx"
+        },
+        {
+          "path": "components/ui/radio.tsx",
+          "type": "registry:ui",
+          "target": "@ui/radio.tsx"
+        },
+        {
+          "path": "components/ui/scope-chip.tsx",
+          "type": "registry:ui",
+          "target": "@ui/scope-chip.tsx"
+        },
+        {
+          "path": "components/ui/scroll-fade.tsx",
+          "type": "registry:ui",
+          "target": "@ui/scroll-fade.tsx"
+        },
+        {
+          "path": "components/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@ui/separator.tsx"
+        },
+        {
+          "path": "components/ui/step-indicator.tsx",
+          "type": "registry:ui",
+          "target": "@ui/step-indicator.tsx"
+        },
+        {
+          "path": "components/ui/tag.tsx",
+          "type": "registry:ui",
+          "target": "@ui/tag.tsx"
+        },
+        {
+          "path": "components/ui/textarea.tsx",
+          "type": "registry:ui",
+          "target": "@ui/textarea.tsx"
+        },
+        {
+          "path": "components/ui/theme-toggle.tsx",
+          "type": "registry:ui",
+          "target": "@ui/theme-toggle.tsx"
+        },
+        {
+          "path": "components/ui/time.tsx",
+          "type": "registry:ui",
+          "target": "@ui/time.tsx"
+        },
+        {
+          "path": "components/ui/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@ui/toggle.tsx"
+        },
+        {
+          "path": "components/ui/tone.ts",
+          "type": "registry:ui",
+          "target": "@ui/tone.ts"
+        },
+        {
+          "path": "components/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@ui/tooltip.tsx"
+        },
+        {
+          "path": "components/workflow/automation-trigger-row.tsx",
+          "type": "registry:component",
+          "target": "@components/workflow/automation-trigger-row.tsx"
+        },
+        {
+          "path": "components/workflow/workflow-canvas.tsx",
+          "type": "registry:component",
+          "target": "@components/workflow/workflow-canvas.tsx"
+        },
+        {
+          "path": "components/workflow/workflow-config-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/workflow/workflow-config-panel.tsx"
+        },
+        {
+          "path": "components/workflow/workflow-edge.tsx",
+          "type": "registry:component",
+          "target": "@components/workflow/workflow-edge.tsx"
+        },
+        {
+          "path": "components/workflow/workflow-node.tsx",
+          "type": "registry:component",
+          "target": "@components/workflow/workflow-node.tsx"
+        },
+        {
+          "path": "components/workspace/agent-session-row.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/agent-session-row.tsx"
+        },
+        {
+          "path": "components/workspace/agent-sessions-sidebar.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/agent-sessions-sidebar.tsx"
+        },
+        {
+          "path": "components/workspace/compose-with-footer.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/compose-with-footer.tsx"
+        },
+        {
+          "path": "components/workspace/new-session-button.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/new-session-button.tsx"
+        },
+        {
+          "path": "components/workspace/recent-session-row.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/recent-session-row.tsx"
+        },
+        {
+          "path": "components/workspace/runtime-files-context-list.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/runtime-files-context-list.tsx"
+        },
+        {
+          "path": "components/workspace/runtime-panel-tabs.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/runtime-panel-tabs.tsx"
+        },
+        {
+          "path": "components/workspace/runtime-process-list.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/runtime-process-list.tsx"
+        },
+        {
+          "path": "components/workspace/runtime-section.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/runtime-section.tsx"
+        },
+        {
+          "path": "components/workspace/runtime-terminal-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/runtime-terminal-panel.tsx"
+        },
+        {
+          "path": "components/workspace/session-overview.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/session-overview.tsx"
+        },
+        {
+          "path": "components/workspace/session-search.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/session-search.tsx"
+        },
+        {
+          "path": "components/workspace/session-status-glyph.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/session-status-glyph.tsx"
+        },
+        {
+          "path": "components/workspace/workspace-chat-header.tsx",
+          "type": "registry:component",
+          "target": "@components/workspace/workspace-chat-header.tsx"
+        },
+        {
+          "path": "components/workspace/workspace-types.ts",
+          "type": "registry:component",
+          "target": "@components/workspace/workspace-types.ts"
+        },
+        {
+          "path": "lib/edge-key.ts",
+          "type": "registry:lib",
+          "target": "@lib/edge-key.ts"
+        },
+        {
+          "path": "lib/format-duration.ts",
+          "type": "registry:lib",
+          "target": "@lib/format-duration.ts"
+        },
+        {
+          "path": "lib/format-number.ts",
+          "type": "registry:lib",
+          "target": "@lib/format-number.ts"
+        },
+        {
+          "path": "public/workflow-grid.svg",
+          "type": "registry:file",
+          "target": "~/public/workflow-grid.svg"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "font-sans": "var(--kit-font-ui)",
+          "font-mono": "var(--kit-font-mono)",
+          "color-grey-50": "var(--kit-color-grey-50)",
+          "color-grey-100": "var(--kit-color-grey-100)",
+          "color-grey-200": "var(--kit-color-grey-200)",
+          "color-grey-300": "var(--kit-color-grey-300)",
+          "color-grey-400": "var(--kit-color-grey-400)",
+          "color-grey-500": "var(--kit-color-grey-500)",
+          "color-grey-600": "var(--kit-color-grey-600)",
+          "color-grey-700": "var(--kit-color-grey-700)",
+          "color-grey-800": "var(--kit-color-grey-800)",
+          "color-grey-900": "var(--kit-color-grey-900)",
+          "color-blue-50": "var(--kit-color-blue-50)",
+          "color-blue-100": "var(--kit-color-blue-100)",
+          "color-blue-200": "var(--kit-color-blue-200)",
+          "color-blue-300": "var(--kit-color-blue-300)",
+          "color-blue-400": "var(--kit-color-blue-400)",
+          "color-blue-500": "var(--kit-color-blue-500)",
+          "color-blue-600": "var(--kit-color-blue-600)",
+          "color-blue-700": "var(--kit-color-blue-700)",
+          "color-blue-800": "var(--kit-color-blue-800)",
+          "color-blue-900": "var(--kit-color-blue-900)",
+          "color-green-50": "var(--kit-color-green-50)",
+          "color-green-100": "var(--kit-color-green-100)",
+          "color-green-200": "var(--kit-color-green-200)",
+          "color-green-300": "var(--kit-color-green-300)",
+          "color-green-400": "var(--kit-color-green-400)",
+          "color-green-500": "var(--kit-color-green-500)",
+          "color-green-600": "var(--kit-color-green-600)",
+          "color-green-700": "var(--kit-color-green-700)",
+          "color-green-800": "var(--kit-color-green-800)",
+          "color-green-900": "var(--kit-color-green-900)",
+          "color-red-50": "var(--kit-color-red-50)",
+          "color-red-100": "var(--kit-color-red-100)",
+          "color-red-200": "var(--kit-color-red-200)",
+          "color-red-300": "var(--kit-color-red-300)",
+          "color-red-400": "var(--kit-color-red-400)",
+          "color-red-500": "var(--kit-color-red-500)",
+          "color-red-600": "var(--kit-color-red-600)",
+          "color-red-700": "var(--kit-color-red-700)",
+          "color-red-800": "var(--kit-color-red-800)",
+          "color-red-900": "var(--kit-color-red-900)",
+          "color-orange-50": "var(--kit-color-orange-50)",
+          "color-orange-100": "var(--kit-color-orange-100)",
+          "color-orange-200": "var(--kit-color-orange-200)",
+          "color-orange-300": "var(--kit-color-orange-300)",
+          "color-orange-400": "var(--kit-color-orange-400)",
+          "color-orange-500": "var(--kit-color-orange-500)",
+          "color-orange-600": "var(--kit-color-orange-600)",
+          "color-orange-700": "var(--kit-color-orange-700)",
+          "color-orange-800": "var(--kit-color-orange-800)",
+          "color-orange-900": "var(--kit-color-orange-900)",
+          "color-canvas": "var(--kit-color-canvas)",
+          "color-sidebar": "var(--kit-color-sidebar)",
+          "color-surface": "var(--kit-color-surface)",
+          "color-surface-hover": "var(--kit-color-surface-hover)",
+          "color-surface-muted": "var(--kit-color-surface-muted)",
+          "color-standout": "var(--kit-color-standout)",
+          "color-primary": "var(--kit-color-text-primary)",
+          "color-secondary": "var(--kit-color-text-secondary)",
+          "color-tertiary": "var(--kit-color-text-tertiary)",
+          "color-disabled": "var(--kit-color-text-disabled)",
+          "color-inverse": "var(--kit-color-text-inverse)",
+          "color-icon": "var(--kit-color-icon-default)",
+          "color-icon-muted": "var(--kit-color-icon-muted)",
+          "color-icon-disabled": "var(--kit-color-icon-disabled)",
+          "color-border-strong": "var(--kit-color-border-strong)",
+          "color-border-default": "var(--kit-color-border-default)",
+          "color-border-soft": "var(--kit-color-border-soft)",
+          "color-accent": "var(--kit-color-accent)",
+          "color-accent-strong": "var(--kit-color-accent-strong)",
+          "color-avatar": "var(--kit-color-avatar)",
+          "color-badge": "var(--kit-color-badge)",
+          "color-badge-soft": "var(--kit-color-badge-soft)",
+          "color-primary-hover": "var(--kit-color-primary-hover)",
+          "color-warning-bg": "var(--kit-color-warning-bg)",
+          "color-warning-fg": "var(--kit-color-warning-fg)",
+          "color-warning-bar": "var(--kit-color-warning-bar)",
+          "color-accent-soft": "var(--kit-color-accent-soft)",
+          "color-accent-soft-hover": "var(--kit-color-accent-soft-hover)",
+          "color-danger-soft": "var(--kit-color-danger-soft)",
+          "color-success-soft-hover": "var(--kit-color-success-soft-hover)",
+          "color-danger-bg": "var(--kit-color-danger-bg)",
+          "color-danger-fg": "var(--kit-color-danger-fg)",
+          "color-danger-strong": "var(--kit-color-danger-strong)",
+          "color-success-strong": "var(--kit-color-success-strong)",
+          "color-success-soft": "var(--kit-color-success-soft)",
+          "color-tooltip-bg": "var(--kit-color-tooltip-bg)",
+          "color-overlay": "var(--kit-color-overlay)",
+          "radius-sm": "var(--kit-radius-sm)",
+          "radius-md": "var(--kit-radius-md)",
+          "radius-lg": "var(--kit-radius-lg)",
+          "radius-pill": "var(--kit-radius-pill)",
+          "radius-round": "var(--kit-radius-round)",
+          "ease-out-quint": "var(--kit-ease-out-quint)",
+          "ease-in-out-strong": "var(--kit-ease-in-out-strong)",
+          "ease-swap": "var(--kit-ease-swap)",
+          "ease-panel": "var(--kit-ease-panel)",
+          "shadow-card": "var(--kit-shadow-card)",
+          "shadow-elevated": "var(--kit-shadow-elevated)",
+          "shadow-shell": "var(--kit-shadow-shell)",
+          "shadow-subtle": "var(--kit-shadow-subtle)"
+        },
+        "light": {
+          "kit-font-ui": "var(--font-geist), var(--font-inter), -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"Helvetica Neue\", Arial, sans-serif",
+          "kit-font-mono": "var(--font-geist-mono), ui-monospace, \"SF Mono\", \"Cascadia Code\", \"Fira Code\", Menlo, Consolas, monospace",
+          "kit-color-grey-50": "#fcfcfc",
+          "kit-color-grey-100": "#f9f9f9",
+          "kit-color-grey-200": "#f0f0f0",
+          "kit-color-grey-300": "#e8e8e8",
+          "kit-color-grey-400": "#e0e0e0",
+          "kit-color-grey-500": "#cecece",
+          "kit-color-grey-600": "#bbbbbb",
+          "kit-color-grey-700": "#8d8d8d",
+          "kit-color-grey-800": "#838383",
+          "kit-color-grey-900": "#646464",
+          "kit-color-blue-50": "#fbfdff",
+          "kit-color-blue-100": "#f4faff",
+          "kit-color-blue-200": "#e6f4fe",
+          "kit-color-blue-300": "#d5efff",
+          "kit-color-blue-400": "#c2e5ff",
+          "kit-color-blue-500": "#96c7f2",
+          "kit-color-blue-600": "#5eb1ef",
+          "kit-color-blue-700": "#0090ff",
+          "kit-color-blue-800": "#0588f0",
+          "kit-color-blue-900": "#0d74ce",
+          "kit-color-green-50": "#fbfefb",
+          "kit-color-green-100": "#f4fbf4",
+          "kit-color-green-200": "#e6f6e6",
+          "kit-color-green-300": "#d6f1d6",
+          "kit-color-green-400": "#c4e8c4",
+          "kit-color-green-500": "#99d19b",
+          "kit-color-green-600": "#6ab86e",
+          "kit-color-green-700": "#46a758",
+          "kit-color-green-800": "#3d9a50",
+          "kit-color-green-900": "#218458",
+          "kit-color-red-50": "#fffcfc",
+          "kit-color-red-100": "#fff8f7",
+          "kit-color-red-200": "#feebe7",
+          "kit-color-red-300": "#ffdcd3",
+          "kit-color-red-400": "#ffcdc2",
+          "kit-color-red-500": "#eca593",
+          "kit-color-red-600": "#df7b63",
+          "kit-color-red-700": "#e54d2e",
+          "kit-color-red-800": "#dd4525",
+          "kit-color-red-900": "#c33113",
+          "kit-color-orange-50": "#fefcfb",
+          "kit-color-orange-100": "#fff7ed",
+          "kit-color-orange-200": "#ffefd6",
+          "kit-color-orange-300": "#ffe0bb",
+          "kit-color-orange-400": "#ffd19a",
+          "kit-color-orange-500": "#f0a765",
+          "kit-color-orange-600": "#e4851d",
+          "kit-color-orange-700": "#f76b15",
+          "kit-color-orange-800": "#ef5f00",
+          "kit-color-orange-900": "#bd4b00",
+          "kit-color-canvas": "#f6f6f6",
+          "kit-color-sidebar": "#f0f0f0",
+          "kit-color-surface": "#ffffff",
+          "kit-color-surface-hover": "#00000010",
+          "kit-color-surface-muted": "#00000008",
+          "kit-color-standout": "#202020",
+          "kit-color-text-primary": "#000000df",
+          "kit-color-text-secondary": "#0000009b",
+          "kit-color-text-secondary-alt": "#0000009b",
+          "kit-color-text-tertiary": "#0000008c",
+          "kit-color-text-disabled": "#00000044",
+          "kit-color-text-inverse": "#ffffff",
+          "kit-color-icon-default": "#000000df",
+          "kit-color-icon-muted": "#0000009b",
+          "kit-color-icon-disabled": "#00000044",
+          "kit-color-border-strong": "#00000028",
+          "kit-color-border-default": "#00000017",
+          "kit-color-border-soft": "#00000010",
+          "kit-color-accent": "#0090ff",
+          "kit-color-accent-strong": "#0d74ce",
+          "kit-color-avatar": "#ee944c",
+          "kit-color-badge": "#0090ff",
+          "kit-color-badge-soft": "#008ff519",
+          "kit-color-primary-hover": "#333333",
+          "kit-color-warning-bg": "#ff8b001a",
+          "kit-color-warning-fg": "#ab6400",
+          "kit-color-warning-bar": "#e4851d",
+          "kit-color-danger-bg": "#e54d2e14",
+          "kit-color-danger-fg": "#c33113",
+          "kit-color-danger-strong": "#dd4525",
+          "kit-color-success-strong": "#218458",
+          "kit-color-success-soft": "#00a3321a",
+          "kit-color-tooltip-bg": "#000000df",
+          "kit-color-accent-soft": "#0090ff1f",
+          "kit-color-danger-soft": "#e54d2e24",
+          "kit-color-accent-soft-hover": "#0090ff33",
+          "kit-color-success-soft-hover": "#00a33226",
+          "kit-color-overlay": "rgba(0, 0, 0, 0.35)",
+          "kit-radius-sm": "4px",
+          "kit-radius-md": "6px",
+          "kit-radius-lg": "12px",
+          "kit-radius-pill": "9999px",
+          "kit-radius-round": "9999px",
+          "kit-ease-out": "cubic-bezier(0, 0, 0.2, 1)",
+          "kit-ease-out-quint": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "kit-ease-in-out-strong": "cubic-bezier(0.77, 0, 0.175, 1)",
+          "kit-ease-swap": "cubic-bezier(0.2, 0, 0, 1)",
+          "kit-ease-panel": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "kit-shadow-card": "0 0 0 1px var(--kit-color-border-soft), 0 1px 2px #0000000f, 0 2px 6px #0000001a, 0 8px 16px #0000000d",
+          "kit-shadow-elevated": "0 0 0 1px var(--kit-color-border-soft), 0 2px 4px #0000000f, 0 8px 16px #0000000d, 0 24px 48px #00000026",
+          "kit-shadow-shell": "0 0 0 1px var(--kit-color-border-soft), 0 1px 2px #0000000a, 0 2px 8px #0000000d",
+          "kit-shadow-subtle": "0 1px 2px #0000000f, 0 2px 4px #0000000a",
+          "kit-terminal-accent": "#0090ff",
+          "kit-terminal-bg": "#fafafa",
+          "kit-terminal-border": "#00000010",
+          "kit-terminal-danger": "#c33113",
+          "kit-terminal-header": "#f3f3f3",
+          "kit-terminal-hover": "rgba(0, 0, 0, 0.05)",
+          "kit-terminal-muted": "#0000009b",
+          "kit-terminal-subtle": "#00000072",
+          "kit-terminal-text": "#000000df"
+        },
+        "dark": {
+          "kit-color-grey-50": "#111111",
+          "kit-color-grey-100": "#191919",
+          "kit-color-grey-200": "#222222",
+          "kit-color-grey-300": "#2a2a2a",
+          "kit-color-grey-400": "#313131",
+          "kit-color-grey-500": "#484848",
+          "kit-color-grey-600": "#606060",
+          "kit-color-grey-700": "#6e6e6e",
+          "kit-color-grey-800": "#7b7b7b",
+          "kit-color-grey-900": "#b4b4b4",
+          "kit-color-blue-50": "#0d1520",
+          "kit-color-blue-100": "#111927",
+          "kit-color-blue-200": "#0d2847",
+          "kit-color-blue-300": "#003362",
+          "kit-color-blue-400": "#004074",
+          "kit-color-blue-500": "#0954a5",
+          "kit-color-blue-600": "#0d6efd",
+          "kit-color-blue-700": "#0090ff",
+          "kit-color-blue-800": "#3b9eff",
+          "kit-color-blue-900": "#70b8ff",
+          "kit-color-green-50": "#0e1512",
+          "kit-color-green-100": "#121b17",
+          "kit-color-green-200": "#132d21",
+          "kit-color-green-300": "#113b29",
+          "kit-color-green-400": "#174933",
+          "kit-color-green-500": "#20573e",
+          "kit-color-green-600": "#28684a",
+          "kit-color-green-700": "#30a46c",
+          "kit-color-green-800": "#33b074",
+          "kit-color-green-900": "#4cc38a",
+          "kit-color-red-50": "#181111",
+          "kit-color-red-100": "#1f1513",
+          "kit-color-red-200": "#391714",
+          "kit-color-red-300": "#4e1511",
+          "kit-color-red-400": "#5e1c16",
+          "kit-color-red-500": "#7f2315",
+          "kit-color-red-600": "#a42a12",
+          "kit-color-red-700": "#e54d2e",
+          "kit-color-red-800": "#ec663e",
+          "kit-color-red-900": "#ff977d",
+          "kit-color-orange-50": "#17120e",
+          "kit-color-orange-100": "#1e160f",
+          "kit-color-orange-200": "#331e0b",
+          "kit-color-orange-300": "#462100",
+          "kit-color-orange-400": "#562800",
+          "kit-color-orange-500": "#7e4019",
+          "kit-color-orange-600": "#a35829",
+          "kit-color-orange-700": "#f76b15",
+          "kit-color-orange-800": "#ff801f",
+          "kit-color-orange-900": "#ffa057",
+          "kit-color-canvas": "#000000",
+          "kit-color-sidebar": "#0a0a0a",
+          "kit-color-surface": "#111111",
+          "kit-color-surface-hover": "#ffffff1b",
+          "kit-color-surface-muted": "#ffffff12",
+          "kit-color-standout": "#222222",
+          "kit-color-text-primary": "#ffffffed",
+          "kit-color-text-secondary": "#ffffffaf",
+          "kit-color-text-secondary-alt": "#ffffffaf",
+          "kit-color-text-tertiary": "#ffffff75",
+          "kit-color-text-disabled": "#ffffff55",
+          "kit-color-text-inverse": "#000000",
+          "kit-color-icon-default": "#ffffffed",
+          "kit-color-icon-muted": "#ffffffaf",
+          "kit-color-icon-disabled": "#ffffff55",
+          "kit-color-border-strong": "#ffffff55",
+          "kit-color-border-default": "#ffffff3b",
+          "kit-color-border-soft": "#ffffff2c",
+          "kit-color-accent": "#0090ff",
+          "kit-color-accent-strong": "#70b8ff",
+          "kit-color-avatar": "#f0a468",
+          "kit-color-badge": "#0090ff",
+          "kit-color-badge-soft": "#1166ff47",
+          "kit-color-primary-hover": "#e0e0e0",
+          "kit-color-warning-bg": "#ffb70026",
+          "kit-color-warning-fg": "#ffca16",
+          "kit-color-warning-bar": "#ff801f",
+          "kit-color-danger-bg": "#ec663e26",
+          "kit-color-danger-fg": "#ff977d",
+          "kit-color-danger-strong": "#ec663e",
+          "kit-color-success-strong": "#4cc38a",
+          "kit-color-success-soft": "#00bb5c1b",
+          "kit-color-tooltip-bg": "#ffffffed",
+          "kit-color-accent-soft": "#0090ff2e",
+          "kit-color-danger-soft": "#ec663e2e",
+          "kit-color-accent-soft-hover": "#0090ff42",
+          "kit-color-success-soft-hover": "#00bb5c2e",
+          "kit-color-overlay": "rgba(0, 0, 0, 0.7)",
+          "kit-shadow-card": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 2px 6px #00000080, 0 8px 24px #000000a0",
+          "kit-shadow-elevated": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 8px 24px #000000b0, 0 24px 64px #000000c0",
+          "kit-shadow-shell": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 2px 8px #00000060, 0 8px 24px #00000070",
+          "kit-shadow-subtle": "0 1px 3px #00000060, 0 2px 6px #00000040",
+          "kit-terminal-accent": "#70b8ff",
+          "kit-terminal-bg": "#0a0a0a",
+          "kit-terminal-border": "#ffffff3b",
+          "kit-terminal-danger": "#ff977d",
+          "kit-terminal-header": "#131313",
+          "kit-terminal-hover": "rgba(255, 255, 255, 0.08)",
+          "kit-terminal-muted": "#ffffffaf",
+          "kit-terminal-subtle": "#ffffff64",
+          "kit-terminal-text": "#ffffffed"
+        }
+      },
+      "css": {
+        "@import \"tw-animate-css\"": {},
+        "@custom-variant dark (&:where(:root.dark, :root.dark *, [data-theme=\"dark\"], [data-theme=\"dark\"] *))": {},
+        ":root": {
+          "color-scheme": "light"
+        },
+        ":root.dark, [data-theme=\"dark\"]": {
+          "color-scheme": "dark"
+        },
+        "html, body": {
+          "background": "var(--kit-color-canvas)",
+          "color": "var(--kit-color-text-primary)",
+          "font-family": "var(--kit-font-ui)",
+          "-webkit-font-smoothing": "antialiased",
+          "text-rendering": "optimizeLegibility"
+        },
+        "@layer base": {
+          "button, input, textarea": {
+            "font": "inherit"
+          },
+          "code, pre, kbd, .font-mono": {
+            "letter-spacing": "-0.02em"
+          },
+          "kbd": {
+            "font-family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", var(--kit-font-ui)"
+          }
+        },
+        "@keyframes kit-thinking-dot": {
+          "0%, 100%": {
+            "opacity": "0.25"
+          },
+          "50%": {
+            "opacity": "1"
+          }
+        },
+        ".thinking-dot": {
+          "animation": "kit-thinking-dot 1.4s cubic-bezier(0.4, 0, 0.6, 1) infinite"
+        },
+        "@keyframes reasoning-pulse": {
+          "0%, 100%": {
+            "opacity": "0.42",
+            "transform": "scale(0.96)"
+          },
+          "50%": {
+            "opacity": "1",
+            "transform": "scale(1)"
+          }
+        },
+        "@keyframes reasoning-row-in": {
+          "from": {
+            "opacity": "0",
+            "transform": "translateY(4px)"
+          },
+          "to": {
+            "opacity": "1",
+            "transform": "translateY(0)"
+          }
+        },
+        "@keyframes indeterminate": {
+          "0%": {
+            "transform": "translateX(-100%)"
+          },
+          "100%": {
+            "transform": "translateX(300%)"
+          }
+        },
+        "@keyframes skeleton-pulse": {
+          "0%, 100%": {
+            "opacity": "1"
+          },
+          "50%": {
+            "opacity": "0.6"
+          }
+        },
+        "@utility animate-skeleton-pulse": {
+          "animation": "skeleton-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite"
+        },
+        "@keyframes workflow-edge-dash": {
+          "to": {
+            "stroke-dashoffset": "-18"
+          }
+        },
+        "@utility animate-workflow-edge-dash": {
+          "animation": "workflow-edge-dash 1.6s linear infinite"
+        },
+        "@keyframes terminal-cursor": {
+          "0%, 49%": {
+            "opacity": "1"
+          },
+          "50%, 100%": {
+            "opacity": "0"
+          }
+        },
+        "@utility animate-terminal-cursor": {
+          "animation": "terminal-cursor 1s steps(1, end) infinite"
+        },
+        "@utility icon-swap-state": {
+          "transition-property": "opacity, scale, filter",
+          "transition-duration": "200ms",
+          "transition-timing-function": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        "@utility icon-swap-active": {
+          "opacity": "1",
+          "scale": "1",
+          "filter": "blur(0)"
+        },
+        "@utility icon-swap-inactive": {
+          "opacity": "0",
+          "scale": "0.25",
+          "filter": "blur(4px)",
+          "pointer-events": "none"
+        },
+        "@utility press-feedback": {
+          "transition-property": "color, background-color, border-color, box-shadow",
+          "transition-duration": "150ms",
+          "transition-timing-function": "var(--kit-ease-out)"
+        },
+        "@keyframes kit-disclosure-down": {
+          "from": {
+            "grid-template-rows": "0fr",
+            "opacity": "0"
+          },
+          "to": {
+            "grid-template-rows": "1fr",
+            "opacity": "1"
+          }
+        },
+        "@utility animate-disclosure-down": {
+          "animation": "kit-disclosure-down 200ms var(--kit-ease-in-out-strong) both"
+        },
+        "@keyframes kit-enter-up": {
+          "from": {
+            "opacity": "0",
+            "transform": "translateY(4px)"
+          },
+          "to": {
+            "opacity": "1",
+            "transform": "translateY(0)"
+          }
+        },
+        "@utility animate-enter-up": {
+          "animation": "kit-enter-up 200ms var(--kit-ease-out-quint) both"
+        },
+        "@media (prefers-reduced-motion: reduce)": {
+          ".icon-swap-state": {
+            "transition-duration": "0ms"
+          },
+          ".animate-enter-up, .animate-disclosure-down": {
+            "animation": "none"
+          },
+          ".animate-spin, .animate-ping, .animate-pulse, .animate-skeleton-pulse, .animate-terminal-cursor, .animate-workflow-edge-dash, [class*=\"reasoning-pulse\"], [class*=\"reasoning-row-in\"], [class*=\"indeterminate\"], .thinking-dot": {
+            "animation": "none !important"
+          }
+        },
+        "[data-theme=\"dark\"]": {
+          "kit-color-grey-50": "#111111",
+          "kit-color-grey-100": "#191919",
+          "kit-color-grey-200": "#222222",
+          "kit-color-grey-300": "#2a2a2a",
+          "kit-color-grey-400": "#313131",
+          "kit-color-grey-500": "#484848",
+          "kit-color-grey-600": "#606060",
+          "kit-color-grey-700": "#6e6e6e",
+          "kit-color-grey-800": "#7b7b7b",
+          "kit-color-grey-900": "#b4b4b4",
+          "kit-color-blue-50": "#0d1520",
+          "kit-color-blue-100": "#111927",
+          "kit-color-blue-200": "#0d2847",
+          "kit-color-blue-300": "#003362",
+          "kit-color-blue-400": "#004074",
+          "kit-color-blue-500": "#0954a5",
+          "kit-color-blue-600": "#0d6efd",
+          "kit-color-blue-700": "#0090ff",
+          "kit-color-blue-800": "#3b9eff",
+          "kit-color-blue-900": "#70b8ff",
+          "kit-color-green-50": "#0e1512",
+          "kit-color-green-100": "#121b17",
+          "kit-color-green-200": "#132d21",
+          "kit-color-green-300": "#113b29",
+          "kit-color-green-400": "#174933",
+          "kit-color-green-500": "#20573e",
+          "kit-color-green-600": "#28684a",
+          "kit-color-green-700": "#30a46c",
+          "kit-color-green-800": "#33b074",
+          "kit-color-green-900": "#4cc38a",
+          "kit-color-red-50": "#181111",
+          "kit-color-red-100": "#1f1513",
+          "kit-color-red-200": "#391714",
+          "kit-color-red-300": "#4e1511",
+          "kit-color-red-400": "#5e1c16",
+          "kit-color-red-500": "#7f2315",
+          "kit-color-red-600": "#a42a12",
+          "kit-color-red-700": "#e54d2e",
+          "kit-color-red-800": "#ec663e",
+          "kit-color-red-900": "#ff977d",
+          "kit-color-orange-50": "#17120e",
+          "kit-color-orange-100": "#1e160f",
+          "kit-color-orange-200": "#331e0b",
+          "kit-color-orange-300": "#462100",
+          "kit-color-orange-400": "#562800",
+          "kit-color-orange-500": "#7e4019",
+          "kit-color-orange-600": "#a35829",
+          "kit-color-orange-700": "#f76b15",
+          "kit-color-orange-800": "#ff801f",
+          "kit-color-orange-900": "#ffa057",
+          "kit-color-canvas": "#000000",
+          "kit-color-sidebar": "#0a0a0a",
+          "kit-color-surface": "#111111",
+          "kit-color-surface-hover": "#ffffff1b",
+          "kit-color-surface-muted": "#ffffff12",
+          "kit-color-standout": "#222222",
+          "kit-color-text-primary": "#ffffffed",
+          "kit-color-text-secondary": "#ffffffaf",
+          "kit-color-text-secondary-alt": "#ffffffaf",
+          "kit-color-text-tertiary": "#ffffff75",
+          "kit-color-text-disabled": "#ffffff55",
+          "kit-color-text-inverse": "#000000",
+          "kit-color-icon-default": "#ffffffed",
+          "kit-color-icon-muted": "#ffffffaf",
+          "kit-color-icon-disabled": "#ffffff55",
+          "kit-color-border-strong": "#ffffff55",
+          "kit-color-border-default": "#ffffff3b",
+          "kit-color-border-soft": "#ffffff2c",
+          "kit-color-accent": "#0090ff",
+          "kit-color-accent-strong": "#70b8ff",
+          "kit-color-avatar": "#f0a468",
+          "kit-color-badge": "#0090ff",
+          "kit-color-badge-soft": "#1166ff47",
+          "kit-color-primary-hover": "#e0e0e0",
+          "kit-color-warning-bg": "#ffb70026",
+          "kit-color-warning-fg": "#ffca16",
+          "kit-color-warning-bar": "#ff801f",
+          "kit-color-danger-bg": "#ec663e26",
+          "kit-color-danger-fg": "#ff977d",
+          "kit-color-danger-strong": "#ec663e",
+          "kit-color-success-strong": "#4cc38a",
+          "kit-color-success-soft": "#00bb5c1b",
+          "kit-color-tooltip-bg": "#ffffffed",
+          "kit-color-accent-soft": "#0090ff2e",
+          "kit-color-danger-soft": "#ec663e2e",
+          "kit-color-accent-soft-hover": "#0090ff42",
+          "kit-color-success-soft-hover": "#00bb5c2e",
+          "kit-color-overlay": "rgba(0, 0, 0, 0.7)",
+          "kit-shadow-card": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 2px 6px #00000080, 0 8px 24px #000000a0",
+          "kit-shadow-elevated": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 8px 24px #000000b0, 0 24px 64px #000000c0",
+          "kit-shadow-shell": "0 0 0 1px var(--kit-color-border-soft), inset 0 1px 0 0 #ffffff12, 0 2px 8px #00000060, 0 8px 24px #00000070",
+          "kit-shadow-subtle": "0 1px 3px #00000060, 0 2px 6px #00000040",
+          "kit-terminal-accent": "#70b8ff",
+          "kit-terminal-bg": "#0a0a0a",
+          "kit-terminal-border": "#ffffff3b",
+          "kit-terminal-danger": "#ff977d",
+          "kit-terminal-header": "#131313",
+          "kit-terminal-hover": "rgba(255, 255, 255, 0.08)",
+          "kit-terminal-muted": "#ffffffaf",
+          "kit-terminal-subtle": "#ffffff64",
+          "kit-terminal-text": "#ffffffed"
+        }
+      },
+      "docs": "Kansho installs as one complete pack. See https://components.getkansho.com/components for component documentation."
+    }
+  ]
+}

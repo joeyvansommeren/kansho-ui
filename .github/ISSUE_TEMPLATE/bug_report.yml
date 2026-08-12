@@ -1,0 +1,52 @@
+name: Bug report
+description: Something is broken in a Kanshō component.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please fill in as much as you can — the more
+        context, the faster the fix.
+
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Which component is affected? (e.g. ToolCallCard, BrailleLoader)
+      placeholder: ToolCallCard
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you get instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal code snippet or link that reproduces the issue.
+      render: tsx
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Kanshō version
+      placeholder: v0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: React version, Next.js version, Tailwind version, browser.
+      placeholder: React 19, Next.js 16, Tailwind v4, Chrome 125
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#F7F7F7"/>
+  <rect x="58" y="54" width="1084" height="567" rx="18" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="58" y="54" width="1084" height="42" rx="18" fill="#EBEBEC"/>
+  <circle cx="86" cy="75" r="6" fill="#D95C66"/>
+  <circle cx="108" cy="75" r="6" fill="#EE944C"/>
+  <circle cx="130" cy="75" r="6" fill="#1F9D4E"/>
+  <rect x="92" y="134" width="408" height="390" rx="12" fill="#FCFCFD" stroke="#E5E5E5"/>
+  <rect x="544" y="134" width="564" height="390" rx="12" fill="#FCFCFD" stroke="#E5E5E5"/>
+  <text x="122" y="177" fill="#1B1B1B" font-family="SF Pro Display, Arial, sans-serif" font-size="23" font-weight="600">Session handoff</text>
+  <text x="574" y="177" fill="#1B1B1B" font-family="SF Pro Display, Arial, sans-serif" font-size="23" font-weight="600">Route handler</text>
+  <rect x="122" y="219" width="318" height="64" rx="10" fill="#F3F3F4"/>
+  <rect x="122" y="314" width="318" height="64" rx="10" fill="#F3F3F4"/>
+  <rect x="122" y="409" width="318" height="64" rx="10" fill="#F3F3F4"/>
+  <text x="150" y="257" fill="#5A5A5C" font-family="SF Pro Display, Arial, sans-serif" font-size="18">1. Sign JWT on server</text>
+  <text x="150" y="352" fill="#5A5A5C" font-family="SF Pro Display, Arial, sans-serif" font-size="18">2. Write HttpOnly cookie</text>
+  <text x="150" y="447" fill="#5A5A5C" font-family="SF Pro Display, Arial, sans-serif" font-size="18">3. Return user payload only</text>
+  <rect x="574" y="222" width="490" height="233" rx="10" fill="#1B1B1B"/>
+  <text x="608" y="268" fill="#A8A9AC" font-family="SFMono-Regular, Menlo, monospace" font-size="20">response.cookies.set("session", token, {</text>
+  <text x="638" y="313" fill="#F4F4F5" font-family="SFMono-Regular, Menlo, monospace" font-size="20">httpOnly: true,</text>
+  <text x="638" y="358" fill="#F4F4F5" font-family="SFMono-Regular, Menlo, monospace" font-size="20">sameSite: "lax",</text>
+  <text x="638" y="403" fill="#F4F4F5" font-family="SFMono-Regular, Menlo, monospace" font-size="20">secure: true,</text>
+  <text x="608" y="448" fill="#A8A9AC" font-family="SFMono-Regular, Menlo, monospace" font-size="20">});</text>
+  <path d="M458 251H520" stroke="#6D78D5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M505 237L520 251L505 265" stroke="#6D78D5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M458 346H520" stroke="#6D78D5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M505 332L520 346L505 360" stroke="#6D78D5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M458 441H520" stroke="#6D78D5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M505 427L520 441L505 455" stroke="#6D78D5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

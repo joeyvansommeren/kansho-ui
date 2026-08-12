@@ -1,0 +1,749 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Align Tailwind's dark: variant with the class-based theme switcher
+   so dark: utilities follow the theme, not the OS preference. */
+@custom-variant dark (&:where(:root.dark, :root.dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+/* ── Kanshō design tokens ───────────────────────────────────────────── */
+:root {
+  color-scheme: light;
+
+  --kit-font-ui: var(--font-geist), var(--font-inter), -apple-system,
+    BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  --kit-font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", "Cascadia Code",
+    "Fira Code", Menlo, Consolas, monospace;
+
+  /* ── Colour scales — Radix-derived numbered ramps (light) ────────────
+     Mapping: 50→step1, 100→step2, 200→step3, 300→step4, 400→step5,
+              500→step7, 600→step8, 700→step9, 800→step10, 900→step11.
+     (Step 6 is perceptually close to 5/7 and omitted; step 12 is reserved
+      for text-level use via existing semantic tokens.)
+     Convention: low numbers = subtle/background, high numbers = strong/foreground
+     in BOTH light and dark modes. Dark values are from Radix dark palette. */
+
+  /* Grey — Radix Gray (cool, near-neutral) · light */
+  --kit-color-grey-50:  #fcfcfc;
+  --kit-color-grey-100: #f9f9f9;
+  --kit-color-grey-200: #f0f0f0;
+  --kit-color-grey-300: #e8e8e8;
+  --kit-color-grey-400: #e0e0e0;
+  --kit-color-grey-500: #cecece;
+  --kit-color-grey-600: #bbbbbb;
+  --kit-color-grey-700: #8d8d8d;
+  --kit-color-grey-800: #838383;
+  --kit-color-grey-900: #646464;
+
+  /* Blue — Radix Blue · light */
+  --kit-color-blue-50:  #fbfdff;
+  --kit-color-blue-100: #f4faff;
+  --kit-color-blue-200: #e6f4fe;
+  --kit-color-blue-300: #d5efff;
+  --kit-color-blue-400: #c2e5ff;
+  --kit-color-blue-500: #96c7f2;
+  --kit-color-blue-600: #5eb1ef;
+  --kit-color-blue-700: #0090ff;
+  --kit-color-blue-800: #0588f0;
+  --kit-color-blue-900: #0d74ce;
+
+  /* Green — Radix Green · light */
+  --kit-color-green-50:  #fbfefb;
+  --kit-color-green-100: #f4fbf4;
+  --kit-color-green-200: #e6f6e6;
+  --kit-color-green-300: #d6f1d6;
+  --kit-color-green-400: #c4e8c4;
+  --kit-color-green-500: #99d19b;
+  --kit-color-green-600: #6ab86e;
+  --kit-color-green-700: #46a758;
+  --kit-color-green-800: #3d9a50;
+  --kit-color-green-900: #218458;
+
+  /* Red — Radix Tomato · light */
+  --kit-color-red-50:  #fffcfc;
+  --kit-color-red-100: #fff8f7;
+  --kit-color-red-200: #feebe7;
+  --kit-color-red-300: #ffdcd3;
+  --kit-color-red-400: #ffcdc2;
+  --kit-color-red-500: #eca593;
+  --kit-color-red-600: #df7b63;
+  --kit-color-red-700: #e54d2e;
+  --kit-color-red-800: #dd4525;
+  --kit-color-red-900: #c33113;
+
+  /* Orange — Radix Orange · light */
+  --kit-color-orange-50:  #fefcfb;
+  --kit-color-orange-100: #fff7ed;
+  --kit-color-orange-200: #ffefd6;
+  --kit-color-orange-300: #ffe0bb;
+  --kit-color-orange-400: #ffd19a;
+  --kit-color-orange-500: #f0a765;
+  --kit-color-orange-600: #e4851d;
+  --kit-color-orange-700: #f76b15;
+  --kit-color-orange-800: #ef5f00;
+  --kit-color-orange-900: #bd4b00;
+
+  /* Surfaces — light shell, faint grey canvas so white cards read as stacked. */
+  --kit-color-canvas: #f6f6f6;
+  --kit-color-sidebar: #f0f0f0;
+  --kit-color-surface: #ffffff;
+  --kit-color-surface-hover: #00000010;
+  --kit-color-surface-muted: #00000008;
+  /* Standout panel — near-black hero surface dropped into the light shell
+     (design.md §5 / §18). Derived from neutral 12. Always paired with an
+     inverted-token subtree (data-theme="dark") so its typography reads light. */
+  --kit-color-standout: #202020;
+
+  --kit-color-text-primary: #000000df;
+  --kit-color-text-secondary: #0000009b;
+  --kit-color-text-secondary-alt: #0000009b;
+  /* Raised from #00000072 to clear WCAG AA 4.5:1 on canvas/surface for small informational text. */
+  --kit-color-text-tertiary: #0000008c;
+  --kit-color-text-disabled: #00000044;
+  --kit-color-text-inverse: #ffffff;
+
+  --kit-color-icon-default: #000000df;
+  --kit-color-icon-muted: #0000009b;
+  --kit-color-icon-disabled: #00000044;
+
+  --kit-color-border-strong: #00000028;
+  --kit-color-border-default: #00000017;
+  --kit-color-border-soft: #00000010;
+
+  /* Brand — Radix Blue (electric), single accent. */
+  --kit-color-accent: #0090ff;
+  --kit-color-accent-strong: #0d74ce;
+  --kit-color-avatar: #ee944c;
+  --kit-color-badge: #0090ff;
+  --kit-color-badge-soft: #008ff519;
+
+  /* Primary button hover — a subtle lift from the near-black primary bg. */
+  --kit-color-primary-hover: #333333;
+
+  /* Semantic — Radix Tomato / Green / Amber.
+     Warning is Amber (step 11), NOT Orange — orange-900 sits too close to
+     tomato red, collapsing the warning/danger distinction. Danger surfaces
+     get their own tint token so consumers never improvise with opacity. */
+  --kit-color-warning-bg: #ff8b001a;
+  --kit-color-warning-fg: #ab6400;
+  /* Warning *fills* (meter bars, segment chips) use a warmer, lighter orange
+     than warning-fg — the amber-11 fg reads heavy/brown as a large fill. Text
+     stays on warning-fg for contrast; only decorative fills use this. */
+  --kit-color-warning-bar: #e4851d;
+
+  --kit-color-danger-bg: #e54d2e14;
+  --kit-color-danger-fg: #c33113;
+  --kit-color-danger-strong: #dd4525;
+  --kit-color-success-strong: #218458;
+  --kit-color-success-soft: #00a3321a;
+  --kit-color-tooltip-bg: #000000df;
+
+  /* Soft tints — alpha-encoded (CSS parity with the 2026-06-02 Figma
+     decision): the alpha lives in the token value, never opaque-token +
+     opacity utility. accent-soft = accent @ 0.12; danger-soft = danger @ 0.14. */
+  --kit-color-accent-soft: #0090ff1f;
+  --kit-color-danger-soft: #e54d2e24;
+
+  /* Hover step for soft-tinted controls (one step deeper than -soft, same
+     alpha-encoding rule). accent @ 0.20; success tint @ 0.15. */
+  --kit-color-accent-soft-hover: #0090ff33;
+  --kit-color-success-soft-hover: #00a33226;
+
+  /* Floater family — overlay scrim used by Modal, Sheet, CommandPalette. */
+  --kit-color-overlay: rgba(0, 0, 0, 0.35);
+
+  --kit-radius-sm: 4px;
+  --kit-radius-md: 6px;
+  --kit-radius-lg: 12px;
+  --kit-radius-pill: 9999px;
+  --kit-radius-round: 9999px;
+
+  /* ── Motion — design.md §16, shipped (previously spec-only).
+     Theme-invariant: defined once here, no dark override needed.
+     ease-out-quint: entering elements (menus, popovers, modals).
+     ease-in-out-strong: on-screen movement/morphs (sliding indicators).
+     ease-swap: icon/content state swaps (§7 icon-swap uses this value).
+     ease-panel: sheets and drawers (iOS-derived curve). */
+  --kit-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --kit-ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+  --kit-ease-in-out-strong: cubic-bezier(0.77, 0, 0.175, 1);
+  --kit-ease-swap: cubic-bezier(0.2, 0, 0, 1);
+  --kit-ease-panel: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Elevation — layered shadow anchored on a 1px border (design.md §14).
+     `card`: resting depth for cards and panels.
+     `elevated`: floating overlays — menus, dropdowns, popovers, tooltips,
+     selects, command palette, modals, sheets.
+     Named `elevated` (not `xl`) so it does not clobber Tailwind's `shadow-xl`. */
+  --kit-shadow-card:
+    0 0 0 1px var(--kit-color-border-soft),
+    0 1px 2px #0000000f,
+    0 2px 6px #0000001a,
+    0 8px 16px #0000000d;
+  --kit-shadow-elevated:
+    0 0 0 1px var(--kit-color-border-soft),
+    0 2px 4px #0000000f,
+    0 8px 16px #0000000d,
+    0 24px 48px #00000026;
+  /* `shell`: the large inset app-shell card. Lighter than `card` — a big
+     full-height surface reads heavy with `card`'s mid layer, so we keep the
+     1px ring and a soft float, dropping the 10% mid drop. */
+  --kit-shadow-shell:
+    0 0 0 1px var(--kit-color-border-soft),
+    0 1px 2px #0000000a,
+    0 2px 8px #0000000d;
+
+  /* Subtle shadow — no 1px border ring; for chips/pills that already have
+     their own border. Soft single-layer depth. */
+  --kit-shadow-subtle:
+    0 1px 2px #0000000f,
+    0 2px 4px #0000000a;
+
+  /* Terminal surface tokens */
+  --kit-terminal-accent: #0090ff;
+  --kit-terminal-bg: #fafafa;
+  --kit-terminal-border: #00000010;
+  --kit-terminal-danger: #c33113;
+  --kit-terminal-header: #f3f3f3;
+  --kit-terminal-hover: rgba(0, 0, 0, 0.05);
+  --kit-terminal-muted: #0000009b;
+  --kit-terminal-subtle: #00000072;
+  --kit-terminal-text: #000000df;
+}
+
+/* ── Dark mode ─────────────────────────────────────────────────────────────── */
+:root.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* ── Colour scales — Radix-derived numbered ramps (dark) ──────────────
+     Same Radix-step mapping as light. Dark Radix palette values used
+     directly, so 50 = near-black surface and 900 = near-white foreground
+     — "low = subtle, high = strong" holds in both modes. */
+
+  /* Grey — Radix Gray (cool) · dark */
+  --kit-color-grey-50:  #111111;
+  --kit-color-grey-100: #191919;
+  --kit-color-grey-200: #222222;
+  --kit-color-grey-300: #2a2a2a;
+  --kit-color-grey-400: #313131;
+  --kit-color-grey-500: #484848;
+  --kit-color-grey-600: #606060;
+  --kit-color-grey-700: #6e6e6e;
+  --kit-color-grey-800: #7b7b7b;
+  --kit-color-grey-900: #b4b4b4;
+
+  /* Blue — Radix Blue · dark */
+  --kit-color-blue-50:  #0d1520;
+  --kit-color-blue-100: #111927;
+  --kit-color-blue-200: #0d2847;
+  --kit-color-blue-300: #003362;
+  --kit-color-blue-400: #004074;
+  --kit-color-blue-500: #0954a5;
+  --kit-color-blue-600: #0d6efd;
+  --kit-color-blue-700: #0090ff;
+  --kit-color-blue-800: #3b9eff;
+  --kit-color-blue-900: #70b8ff;
+
+  /* Green — Radix Green · dark */
+  --kit-color-green-50:  #0e1512;
+  --kit-color-green-100: #121b17;
+  --kit-color-green-200: #132d21;
+  --kit-color-green-300: #113b29;
+  --kit-color-green-400: #174933;
+  --kit-color-green-500: #20573e;
+  --kit-color-green-600: #28684a;
+  --kit-color-green-700: #30a46c;
+  --kit-color-green-800: #33b074;
+  --kit-color-green-900: #4cc38a;
+
+  /* Red — Radix Tomato · dark */
+  --kit-color-red-50:  #181111;
+  --kit-color-red-100: #1f1513;
+  --kit-color-red-200: #391714;
+  --kit-color-red-300: #4e1511;
+  --kit-color-red-400: #5e1c16;
+  --kit-color-red-500: #7f2315;
+  --kit-color-red-600: #a42a12;
+  --kit-color-red-700: #e54d2e;
+  --kit-color-red-800: #ec663e;
+  --kit-color-red-900: #ff977d;
+
+  /* Orange — Radix Orange · dark */
+  --kit-color-orange-50:  #17120e;
+  --kit-color-orange-100: #1e160f;
+  --kit-color-orange-200: #331e0b;
+  --kit-color-orange-300: #462100;
+  --kit-color-orange-400: #562800;
+  --kit-color-orange-500: #7e4019;
+  --kit-color-orange-600: #a35829;
+  --kit-color-orange-700: #f76b15;
+  --kit-color-orange-800: #ff801f;
+  --kit-color-orange-900: #ffa057;
+
+  /* Surfaces — true-black shell, #111 cards, white inset highlight via shadow. */
+  --kit-color-canvas: #000000;
+  --kit-color-sidebar: #0a0a0a;
+  --kit-color-surface: #111111;
+  --kit-color-surface-hover: #ffffff1b;
+  --kit-color-surface-muted: #ffffff12;
+  /* Standout panel — dark shell inverts the relationship (design.md §5): the
+     panel steps up to gray-3 so it still separates from the true-black canvas. */
+  --kit-color-standout: #222222;
+
+  --kit-color-text-primary: #ffffffed;
+  --kit-color-text-secondary: #ffffffaf;
+  --kit-color-text-secondary-alt: #ffffffaf;
+  /* Raised from #ffffff64 to clear WCAG AA 4.5:1 on canvas/surface for small informational text. */
+  --kit-color-text-tertiary: #ffffff75;
+  --kit-color-text-disabled: #ffffff55;
+  --kit-color-text-inverse: #000000;
+
+  --kit-color-icon-default: #ffffffed;
+  --kit-color-icon-muted: #ffffffaf;
+  --kit-color-icon-disabled: #ffffff55;
+
+  --kit-color-border-strong: #ffffff55;
+  --kit-color-border-default: #ffffff3b;
+  --kit-color-border-soft: #ffffff2c;
+
+  /* Brand — Radix Blue, accent-strong lifts for dark legibility. */
+  --kit-color-accent: #0090ff;
+  --kit-color-accent-strong: #70b8ff;
+  --kit-color-avatar: #f0a468;
+  --kit-color-badge: #0090ff;
+  --kit-color-badge-soft: #1166ff47;
+
+  /* Primary button hover — slightly lighter in dark to show interaction. */
+  --kit-color-primary-hover: #e0e0e0;
+
+  /* Semantic — Radix Tomato / Green / Amber (dark steps).
+     Tint tokens are stronger in dark: low-alpha warm overlays disappear on
+     #111 surfaces, so the tints need more presence to read at all. */
+  --kit-color-warning-bg: #ffb70026;
+  --kit-color-warning-fg: #ffca16;
+  /* Dark: a bright warm orange for fills (dark warning-fg is already a bright
+     amber, but this keeps meter bars reading "orange", not yellow). */
+  --kit-color-warning-bar: #ff801f;
+
+  --kit-color-danger-bg: #ec663e26;
+  --kit-color-danger-fg: #ff977d;
+  --kit-color-danger-strong: #ec663e;
+  --kit-color-success-strong: #4cc38a;
+  --kit-color-success-soft: #00bb5c1b;
+  --kit-color-tooltip-bg: #ffffffed;
+
+  /* Soft tints — stronger in dark (same rule as the tint tokens above:
+     low-alpha overlays disappear on #111 surfaces). */
+  --kit-color-accent-soft: #0090ff2e;
+  --kit-color-danger-soft: #ec663e2e;
+
+  /* Hover step for soft-tinted controls — stronger in dark, same rule. */
+  --kit-color-accent-soft-hover: #0090ff42;
+  --kit-color-success-soft-hover: #00bb5c2e;
+
+  /* Dark mode overlay — slightly heavier so the canvas reads as recessed. */
+  --kit-color-overlay: rgba(0, 0, 0, 0.7);
+
+  /* Elevation — dark: the 1px white inset top highlight is load-bearing
+     (design.md §14); it's what makes #111 cards read as lit from above. */
+  --kit-shadow-card:
+    0 0 0 1px var(--kit-color-border-soft),
+    inset 0 1px 0 0 #ffffff12,
+    0 2px 6px #00000080,
+    0 8px 24px #000000a0;
+  --kit-shadow-elevated:
+    0 0 0 1px var(--kit-color-border-soft),
+    inset 0 1px 0 0 #ffffff12,
+    0 8px 24px #000000b0,
+    0 24px 64px #000000c0;
+  /* `shell` — dark: keep the load-bearing ring + inset top highlight, soften
+     the drop so the big card floats quietly against the sidebar. */
+  --kit-shadow-shell:
+    0 0 0 1px var(--kit-color-border-soft),
+    inset 0 1px 0 0 #ffffff12,
+    0 2px 8px #00000060,
+    0 8px 24px #00000070;
+
+  /* Subtle shadow — softer in dark where ambient contrast is already high. */
+  --kit-shadow-subtle:
+    0 1px 3px #00000060,
+    0 2px 6px #00000040;
+
+  --kit-terminal-accent: #70b8ff;
+  --kit-terminal-bg: #0a0a0a;
+  --kit-terminal-border: #ffffff3b;
+  --kit-terminal-danger: #ff977d;
+  --kit-terminal-header: #131313;
+  --kit-terminal-hover: rgba(255, 255, 255, 0.08);
+  --kit-terminal-muted: #ffffffaf;
+  --kit-terminal-subtle: #ffffff64;
+  --kit-terminal-text: #ffffffed;
+}
+
+/* Expose tokens to Tailwind v4 utilities (e.g. bg-canvas, text-primary). */
+@theme inline {
+  --font-sans: var(--kit-font-ui);
+  --font-mono: var(--kit-font-mono);
+
+  /* ── Numbered colour scales — bg-grey-100, text-blue-600, etc. ── */
+
+  /* Grey 50–900 */
+  --color-grey-50:  var(--kit-color-grey-50);
+  --color-grey-100: var(--kit-color-grey-100);
+  --color-grey-200: var(--kit-color-grey-200);
+  --color-grey-300: var(--kit-color-grey-300);
+  --color-grey-400: var(--kit-color-grey-400);
+  --color-grey-500: var(--kit-color-grey-500);
+  --color-grey-600: var(--kit-color-grey-600);
+  --color-grey-700: var(--kit-color-grey-700);
+  --color-grey-800: var(--kit-color-grey-800);
+  --color-grey-900: var(--kit-color-grey-900);
+
+  /* Blue 50–900 */
+  --color-blue-50:  var(--kit-color-blue-50);
+  --color-blue-100: var(--kit-color-blue-100);
+  --color-blue-200: var(--kit-color-blue-200);
+  --color-blue-300: var(--kit-color-blue-300);
+  --color-blue-400: var(--kit-color-blue-400);
+  --color-blue-500: var(--kit-color-blue-500);
+  --color-blue-600: var(--kit-color-blue-600);
+  --color-blue-700: var(--kit-color-blue-700);
+  --color-blue-800: var(--kit-color-blue-800);
+  --color-blue-900: var(--kit-color-blue-900);
+
+  /* Green 50–900 */
+  --color-green-50:  var(--kit-color-green-50);
+  --color-green-100: var(--kit-color-green-100);
+  --color-green-200: var(--kit-color-green-200);
+  --color-green-300: var(--kit-color-green-300);
+  --color-green-400: var(--kit-color-green-400);
+  --color-green-500: var(--kit-color-green-500);
+  --color-green-600: var(--kit-color-green-600);
+  --color-green-700: var(--kit-color-green-700);
+  --color-green-800: var(--kit-color-green-800);
+  --color-green-900: var(--kit-color-green-900);
+
+  /* Red 50–900 */
+  --color-red-50:  var(--kit-color-red-50);
+  --color-red-100: var(--kit-color-red-100);
+  --color-red-200: var(--kit-color-red-200);
+  --color-red-300: var(--kit-color-red-300);
+  --color-red-400: var(--kit-color-red-400);
+  --color-red-500: var(--kit-color-red-500);
+  --color-red-600: var(--kit-color-red-600);
+  --color-red-700: var(--kit-color-red-700);
+  --color-red-800: var(--kit-color-red-800);
+  --color-red-900: var(--kit-color-red-900);
+
+  /* Orange 50–900 */
+  --color-orange-50:  var(--kit-color-orange-50);
+  --color-orange-100: var(--kit-color-orange-100);
+  --color-orange-200: var(--kit-color-orange-200);
+  --color-orange-300: var(--kit-color-orange-300);
+  --color-orange-400: var(--kit-color-orange-400);
+  --color-orange-500: var(--kit-color-orange-500);
+  --color-orange-600: var(--kit-color-orange-600);
+  --color-orange-700: var(--kit-color-orange-700);
+  --color-orange-800: var(--kit-color-orange-800);
+  --color-orange-900: var(--kit-color-orange-900);
+
+  /* ── Semantic tokens (unchanged — existing components depend on these) ── */
+
+  --color-canvas: var(--kit-color-canvas);
+  --color-sidebar: var(--kit-color-sidebar);
+  --color-surface: var(--kit-color-surface);
+  --color-surface-hover: var(--kit-color-surface-hover);
+  --color-surface-muted: var(--kit-color-surface-muted);
+  --color-standout: var(--kit-color-standout);
+
+  --color-primary: var(--kit-color-text-primary);
+  --color-secondary: var(--kit-color-text-secondary);
+  --color-tertiary: var(--kit-color-text-tertiary);
+  --color-disabled: var(--kit-color-text-disabled);
+  --color-inverse: var(--kit-color-text-inverse);
+
+  --color-icon: var(--kit-color-icon-default);
+  --color-icon-muted: var(--kit-color-icon-muted);
+  --color-icon-disabled: var(--kit-color-icon-disabled);
+
+  --color-border-strong: var(--kit-color-border-strong);
+  --color-border-default: var(--kit-color-border-default);
+  --color-border-soft: var(--kit-color-border-soft);
+
+  --color-accent: var(--kit-color-accent);
+  --color-accent-strong: var(--kit-color-accent-strong);
+  --color-avatar: var(--kit-color-avatar);
+  --color-badge: var(--kit-color-badge);
+  --color-badge-soft: var(--kit-color-badge-soft);
+
+  --color-primary-hover: var(--kit-color-primary-hover);
+
+  --color-warning-bg: var(--kit-color-warning-bg);
+  --color-warning-fg: var(--kit-color-warning-fg);
+  --color-warning-bar: var(--kit-color-warning-bar);
+  --color-accent-soft: var(--kit-color-accent-soft);
+  --color-accent-soft-hover: var(--kit-color-accent-soft-hover);
+  --color-danger-soft: var(--kit-color-danger-soft);
+  --color-success-soft-hover: var(--kit-color-success-soft-hover);
+  --color-danger-bg: var(--kit-color-danger-bg);
+  --color-danger-fg: var(--kit-color-danger-fg);
+  --color-danger-strong: var(--kit-color-danger-strong);
+  --color-success-strong: var(--kit-color-success-strong);
+  --color-success-soft: var(--kit-color-success-soft);
+  --color-tooltip-bg: var(--kit-color-tooltip-bg);
+  --color-overlay: var(--kit-color-overlay);
+
+  --radius-sm: var(--kit-radius-sm);
+  --radius-md: var(--kit-radius-md);
+  --radius-lg: var(--kit-radius-lg);
+  --radius-pill: var(--kit-radius-pill);
+  --radius-round: var(--kit-radius-round);
+
+  /* Easing utilities — ease-out-quint, ease-in-out-strong, ease-swap,
+     ease-panel. Tailwind's built-in `ease-out` is left untouched. */
+  --ease-out-quint: var(--kit-ease-out-quint);
+  --ease-in-out-strong: var(--kit-ease-in-out-strong);
+  --ease-swap: var(--kit-ease-swap);
+  --ease-panel: var(--kit-ease-panel);
+
+  --shadow-card: var(--kit-shadow-card);
+  --shadow-elevated: var(--kit-shadow-elevated);
+  --shadow-shell: var(--kit-shadow-shell);
+  --shadow-subtle: var(--kit-shadow-subtle);
+}
+
+html,
+body {
+  background: var(--kit-color-canvas);
+  color: var(--kit-color-text-primary);
+  font-family: var(--kit-font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@layer base {
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  /* Geist Mono at UI sizes benefits from −2% tracking (tighter than default).
+     Applies to all monospace contexts: font-mono utility, code, and pre. */
+  code,
+  pre,
+  kbd,
+  .font-mono {
+    letter-spacing: -0.02em;
+  }
+
+  /* Keyboard hints: lead with the system font so symbol glyphs (⌘ U+2318,
+     ⌥, ⇧) always render — Geist has no glyph there and shows tofu. */
+  kbd {
+    font-family:
+      -apple-system, BlinkMacSystemFont, "Segoe UI", var(--kit-font-ui);
+  }
+}
+
+/* ── Thinking indicator — three-dot chat placeholder ────────────────────
+   Opacity pulse (0.25 → 1) on a 1.4s ease-in-out loop. Each dot uses a
+   160ms stagger via inline animationDelay. No scale — dots are 5px; a
+   scale shift at that size reads as jitter, not presence. */
+@keyframes kit-thinking-dot {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.thinking-dot {
+  animation: kit-thinking-dot 1.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes reasoning-pulse {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes reasoning-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Indeterminate progress bar: a 1/3-width bar slides across the track. */
+@keyframes indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+
+/* Skeleton pulse: Tailwind's animate-pulse dips to 50% opacity, which lets
+   the already-faint surface-muted fill all but vanish at the trough and read
+   as blinking. A raised trough (0.6) keeps the placeholder present — same
+   2s ease-in-out cadence, quieter amplitude. */
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@utility animate-skeleton-pulse {
+  animation: skeleton-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Workflow edge dash flow: stroke-dashoffset shifts by two full
+   "5 4" patterns (18px) per cycle so the dashes appear to travel. */
+@keyframes workflow-edge-dash {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+@utility animate-workflow-edge-dash {
+  animation: workflow-edge-dash 1.6s linear infinite;
+}
+
+/* Terminal cursor blink: equal on/off phases for a classic shell cadence. */
+@keyframes terminal-cursor {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@utility animate-terminal-cursor {
+  animation: terminal-cursor 1s steps(1, end) infinite;
+}
+
+/* ── §7 Icon state-swap ──────────────────────────────────────────────
+   CSS cross-fade for genuine icon state-swaps (copy→check, play→pause).
+   Both icons live in the DOM; the active one transitions to
+   opacity 1 / scale 1 / blur 0, the inactive one to
+   opacity 0 / scale 0.25 / blur 4px — symmetrically.
+   Easing: cubic-bezier(0.2, 0, 0, 1). Duration: 200ms. Bounce: 0.
+   ──────────────────────────────────────────────────────────────────── */
+
+@utility icon-swap-state {
+  transition-property: opacity, scale, filter;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@utility icon-swap-active {
+  opacity: 1;
+  scale: 1;
+  filter: blur(0);
+}
+
+@utility icon-swap-inactive {
+  opacity: 0;
+  scale: 0.25;
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+/* ── Press feedback — colour-only (press-scale removed 2026-07-06) ─────
+   Buttons feed back through colour, not movement — the scale-on-press was
+   removed at the owner's request. Retained as a named utility (rather than
+   deleting it from ~57 call sites) so button colour/shadow transitions stay
+   smooth and the utility can carry future press treatment if wanted. */
+@utility press-feedback {
+  transition-property: color, background-color, border-color, box-shadow;
+  transition-duration: 150ms;
+  transition-timing-function: var(--kit-ease-out);
+}
+
+/* ── Disclosure expand — enter-only height animation ──────────────────
+   grid-template-rows 0fr→1fr on mount; collapse stays an instant unmount
+   (consumers assert content absence after collapse). Pair with a
+   min-h-0 overflow-hidden inner wrapper. */
+@keyframes kit-disclosure-down {
+  from {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+  to {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+
+@utility animate-disclosure-down {
+  animation: kit-disclosure-down 200ms var(--kit-ease-in-out-strong) both;
+}
+
+/* ── List/row entrance — 4px rise + fade, one-shot ────────────────────
+   Stagger with inline animationDelay (30–80ms per row, cap ~6 rows). */
+@keyframes kit-enter-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility animate-enter-up {
+  animation: kit-enter-up 200ms var(--kit-ease-out-quint) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-swap-state {
+    transition-duration: 0ms;
+  }
+
+  /* Entrances collapse to no-motion. (Press feedback is now colour-only —
+     no transform to neutralise.) */
+  .animate-enter-up,
+  .animate-disclosure-down {
+    animation: none;
+  }
+
+  /* Vestibular safety (WCAG 2.3.3): stop continuous / looping motion.
+     Looping indicators freeze in place — still visible, just not moving.
+     Covers Tailwind's looping utilities, the terminal cursor, and the
+     kit's custom infinite keyframes (reasoning pulse, indeterminate bar).
+     Brief one-shot entrances (reasoning rows) are also neutralised. */
+  .animate-spin,
+  .animate-ping,
+  .animate-pulse,
+  .animate-skeleton-pulse,
+  .animate-terminal-cursor,
+  .animate-workflow-edge-dash,
+  [class*="reasoning-pulse"],
+  [class*="reasoning-row-in"],
+  [class*="indeterminate"],
+  .thinking-dot {
+    animation: none !important;
+  }
+}

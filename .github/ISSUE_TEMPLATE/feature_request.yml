@@ -1,0 +1,40 @@
+name: Feature / component request
+description: Suggest a new component or an addition to an existing one.
+labels: ["roadmap"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests go to the roadmap — they are captured but not
+        committed to a timeline. Check the pinned roadmap Discussion first
+        to see if it is already tracked.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: >
+        Describe the agent UI scenario you are building and what is missing.
+        Concrete use cases get prioritised faster than abstract requests.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: >
+        What would the component or change look like? Props, states, rough
+        sketch, prior art — whatever helps.
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - New state / variant on an existing component
+        - New component in an existing family
+        - New component family
+        - Something else
+    validations:
+      required: true
